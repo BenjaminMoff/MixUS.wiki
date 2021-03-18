@@ -1,4 +1,3 @@
-## Tools
 * Soldering Iron
 * M3 Allen Key or Screwdriver
 * Phillips Screwdriver
