@@ -1,3 +1,3 @@
 Welcome to the MixUS wiki!
 
-<video src="SubAss_X_Carriage.mp4" width="320" height="200" controls preload></video>
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/ijn0GLN2ECU&ab_channel=RaphaëlCloutier/0.jpg)](https://www.youtube.com/watch?v=ijn0GLN2ECU&ab_channel=Rapha%C3%ABlCloutier)
