@@ -54,6 +54,7 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 ## SubAss_Y_Wheel_Bracket
 ### Exploded-view
 ### Animation 
+![](SubAss_Y_Wheel_Bracket.gif)
 ### Additionnal informations
 
 ***
