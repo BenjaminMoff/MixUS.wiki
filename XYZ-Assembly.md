@@ -1,4 +1,8 @@
 For each sub-assembly, follow the corresponding animation and exploded-view. This page will specifie some detail about the assembly process for some sub-assembly.
+For each stepper motor, you will need to remove 2 opposites screws. This allow to use M3 x 12mm everywhere in the assembly. 
+
+''' IMAGE '''
+
 
 ## SubAss_2040_Extrusion
 * You need 2 types of insert/screw. 
@@ -12,6 +16,11 @@ For each sub-assembly, follow the corresponding animation and exploded-view. Thi
 * If you feel that « Y_Pinion » is loose on the nema17 shaft, you can install a M2.5 Insert and use a M2.5 screw to secure it. 
 
 ''' IMAGE '''
+
+* « Y_Wheel_bracket » has a slot to adjust the height of the wheel. 
+
+''' IMAGE '''
+ 
 ## SubAss_Z_Motor_Bracket
 * Two assembly are requires : 
 
