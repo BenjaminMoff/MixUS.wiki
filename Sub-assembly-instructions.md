@@ -1,4 +1,4 @@
-For each sub-assembly, follow the corresponding animation and explod-view. This page will specifie some detail about the assembly process. 
+For each sub-assembly, follow the corresponding animation and exploded-view. This page will specifie some detail about the assembly process. 
 
 ## 2040 printable extrusion
 
