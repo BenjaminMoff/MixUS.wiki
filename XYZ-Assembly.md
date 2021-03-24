@@ -3,25 +3,11 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 
 ''' IMAGE '''
 
-
+***
 ## SubAss_2040_Extrusion
-* You need 2 types of insert/screw. 
-
-''' IMAGE '''
-* You need 3 types of connector. 
-
-''' IMAGE '''
-
-## SubAss_X_Carriage
-* If you feel that « Y_Pinion » is loose on the nema17 shaft, you can install a M2.5 Insert and use a M2.5 screw to secure it. 
-
-''' IMAGE '''
-
-* « Y_Wheel_bracket » has a slot to adjust the height of the wheel. 
-
-''' IMAGE '''
- 
-## SubAss_Z_Motor_Bracket
+### Exploded-view
+### Animation 
+### Additionnal informations 
 * Two assembly are requires : 
 
    1. Z_Motor_bracket (default configuration) 
@@ -30,5 +16,60 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 
 * You may need to drill (8mm drill bit) the 8mm rod hole. This make sure the rod fits easily. 
 
-![](https://github.com/BenjaminMoff/MixUS/blob/main/Z_Axis_drill.png)
+***
+## SubAss_X_Carriage
+### Exploded-view
+### Animation 
+### Additionnal information
+* If you feel that « Y_Pinion » is loose on the nema17 shaft, you can install a M2.5 Insert and use a M2.5 screw to secure it. : ''' IMAGE '''
+
+* « Y_Wheel_bracket » has a slot to adjust the height of the wheel. :''' IMAGE '''
+
+
+***
+## SubAss_X_Connector_Plate
+### Exploded-view
+### Animation 
+### Additionnal informations
+
+***
+## SubAss_X_Idler_Plate
+### Exploded-view
+### Animation 
+### Additionnal informations
+
+***
+## SubAss_X_Motor_Plate
+### Exploded-view
+### Animation 
+### Additionnal informations
+
+***
+## SubAss_Y_Carriage
+### Exploded-view
+### Animation 
+### Additionnal informations
+
+***
+## SubAss_Y_Wheel_Bracket
+### Exploded-view
+### Animation 
+### Additionnal informations
+
+***
+## SubAss_Z_Motor_Bracket
+### Exploded-view
+### Animation 
+### Additionnal informations
+* Two assembly are requires : 
+
+   1. Y_Wheel_bracket (default configuration) 
+                              
+   2. Y_Wheel_bracket (Symmetry configuration)
+
+***
+## SubAss_Z_Pusher
+### Exploded-view
+### Animation 
+### Additionnal informations
 
