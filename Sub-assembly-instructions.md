@@ -16,5 +16,5 @@ For each sub-assembly, follow the corresponding animation and explod-view. This 
 
 * You may need to drill (8mm drill bit) the 8mm rod hole. This make sure the rod fits easily. 
 
-PHOTO : '''' Z_axis_dril ''''
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Z_Axis_drill.png)
 
