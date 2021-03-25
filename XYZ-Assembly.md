@@ -1,21 +1,19 @@
 For each sub-assembly, follow the corresponding animation and exploded-view. This page will specifie some detail about the assembly process for some sub-assembly.
 For each stepper motor, you will need to remove 2 opposites screws. This allow to use M3 x 12mm everywhere in the assembly. 
 
-''' IMAGE '''
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Nema17.png)
 
 ***
 ## [SubAss_2040_Extrusion](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20MP4/SubAss_2040_Extrusion.mp4)
 ### Exploded-view
 ### Animation 
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_2040_Extrusion.gif)
-### Additionnal informations 
-* Two assembly are requires : 
+### Additionnal informations  
+* 2 types of inserts/screw are used : 
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/2040_insert_Screw_Type.png)
+* 3 configurations of « 2040_Connector_Extrusion » are used :
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Connector_type.png)
 
-   1. Z_Motor_bracket (default configuration) 
-                              
-   2. Z_Motor_bracket (Symmetry configuration)
-
-* You may need to drill (8mm drill bit) the 8mm rod hole. This make sure the rod fits easily. 
 
 ***
 ## [SubAss_X_Carriage](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20MP4/SubAss_X_Carriage.mp4)
@@ -23,10 +21,20 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 ### Animation 
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_X_Carriage.gif)
 ### Additionnal information
-* If you feel that « Y_Pinion » is loose on the nema17 shaft, you can install a M2.5 Insert and use a M2.5 screw to secure it. : ''' IMAGE '''
+* If you feel that « Y_Pinion » is loose on the nema17 shaft, you can install a M2.5 Insert and use a M2.5 screw to secure it. : 
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Y_Pinion_Insert.png)
 
-* « Y_Wheel_bracket » has a slot to adjust the height of the wheel. :''' IMAGE '''
+* « Y_Wheel_bracket » has a slot to adjust the height of the wheel : 
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Slot_Y_Wheel.png)
 
+* The bearing of « Y_Wheel_bracket » need to be center :
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Y_Wheel_Support_Centering.png) 
+
+* Use these pictures for cable management :
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Wiring1.jpg)
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Wiring2.jpg)
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Wiring3.jpg)
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Wiring4.jpg)
 
 ***
 ## [SubAss_X_Connector_Plate](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20MP4/SubAss_X_Connector_Plate.mp4)
