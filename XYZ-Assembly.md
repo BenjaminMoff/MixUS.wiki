@@ -49,6 +49,9 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/V_Wheel_Centering.png) 
 
+* « X_Carriage » has a 2 slot to adjust the position of the V slot wheel with the 2040 extrusion. 
+
+
 * Use these pictures for cable management :
 
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Wiring1.jpg)
