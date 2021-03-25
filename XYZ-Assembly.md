@@ -73,6 +73,7 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_X_Connector_Plate.gif)
 ### Additionnal informations
+* You will need to drill all for corner hole to be able to use M3 screw. 
 
 
 ***
@@ -84,6 +85,8 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_X_Idler_Plate.gif)
 ### Additionnal informations
+* « X_Idler_Plate » has a slot to adjust the tension of the belt. 
+
 
 ***
 ## SubAss_X_Motor_Plate
@@ -104,6 +107,9 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_Y_Carriage.gif)
 ### Additionnal informations
+* Depending of your 3D printer accuracy, you may need to sand down « Y_rail » and « Y_rack ». Make sure they can move freely in « Y_Support_rail ».
+* You can use only 2 inserts/screws for mounting « Y_rail » and « Y_rack ». 
+
 
 ***
 ## SubAss_Y_Wheel_Bracket 
