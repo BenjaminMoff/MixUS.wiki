@@ -35,18 +35,23 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_X_Carriage.gif)
 ### Additionnal information
 * If you feel that « Y_Pinion » is loose on the nema17 shaft, you can install a M2.5 Insert and use a M2.5 screw to secure it. : 
+
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Y_Pinion_Insert.png)
 
 * « Y_Wheel_bracket » has a slot to adjust the height of the wheel : 
+
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Slot_Y_Wheel.png)
 
 * The bearing of « Y_Wheel_bracket » need to be center :
+
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Y_Wheel_Support_Centering.png) 
 
 * V slot Wheel need to be center : 
+
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/V_Wheel_Centering.png) 
 
 * Use these pictures for cable management :
+
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Wiring1.jpg)
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Wiring2.jpg)
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Wiring3.jpg)
