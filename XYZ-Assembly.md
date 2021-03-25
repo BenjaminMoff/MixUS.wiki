@@ -55,6 +55,8 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 
 * Make sure that all four V slot wheel rotate freely :
 
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/V_Slot_Wheel_Freely_Rotating.gif)
+
 * Use these pictures for cable management :
 
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Wiring1.jpg)
