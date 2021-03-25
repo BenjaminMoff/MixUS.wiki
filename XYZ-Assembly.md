@@ -99,6 +99,11 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_Y_Wheel_Bracket.gif)
 ### Additionnal informations
+* Two assembly are requires : 
+
+   1. Y_Wheel_bracket : default configuration)
+                              
+   2. Y_Wheel_bracket : symmetry configuration
 
 ***
 ## SubAss_Z_Motor_Bracket 
@@ -111,9 +116,9 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 ### Additionnal informations
 * Two assembly are requires : 
 
-   1. Y_Wheel_bracket (default configuration) 
+   1. Z_motor_bracket : default configuration
                               
-   2. Y_Wheel_bracket (Symmetry configuration)
+   2. Z_motor_bracket : Symmetry configuration
 
 ***
 ## SubAss_Z_Pusher 
