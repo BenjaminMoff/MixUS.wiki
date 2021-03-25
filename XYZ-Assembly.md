@@ -43,6 +43,9 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 * The bearing of « Y_Wheel_bracket » need to be center :
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Y_Wheel_Support_Centering.png) 
 
+* The four V slot Wheel need to be center : 
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/V_Wheel_Centering.png) 
+
 * Use these pictures for cable management :
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Wiring1.jpg)
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Wiring2.jpg)
