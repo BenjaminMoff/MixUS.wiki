@@ -160,3 +160,6 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/Sub_Ass_XYZ.gif)
 ### Additionnal informations
+* Make sure « SubAss_X_Connector_Plate » is in this orientation :
+
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Orientation_SubAss_X_Connector_Plate.png)
