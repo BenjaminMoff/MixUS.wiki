@@ -163,3 +163,5 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 * Make sure « SubAss_X_Connector_Plate » is in this orientation :
 
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Orientation_SubAss_X_Connector_Plate.png)
+
+* Pass the GT2 belt inside the extrusion and secure it with tie-wrap :
