@@ -7,6 +7,7 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 ## SubAss_2040_Extrusion
 ### Exploded-view
 ### Animation 
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_2040_Extrusion.gif)
 ### Additionnal informations 
 * Two assembly are requires : 
 
@@ -20,6 +21,7 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 ## SubAss_X_Carriage
 ### Exploded-view
 ### Animation 
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_X_Carriage.gif)
 ### Additionnal information
 * If you feel that « Y_Pinion » is loose on the nema17 shaft, you can install a M2.5 Insert and use a M2.5 screw to secure it. : ''' IMAGE '''
 
@@ -30,6 +32,7 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 ## SubAss_X_Connector_Plate
 ### Exploded-view
 ### Animation 
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_X_Connector_Plate.gif)
 ### Additionnal informations
 
 
@@ -37,31 +40,35 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 ## SubAss_X_Idler_Plate
 ### Exploded-view
 ### Animation 
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_X_Idler_Plate.gif)
 ### Additionnal informations
 
 ***
 ## SubAss_X_Motor_Plate
 ### Exploded-view
 ### Animation 
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_X_Motor_Plate.gif)
 ### Additionnal informations
 
 ***
 ## SubAss_Y_Carriage
 ### Exploded-view
 ### Animation 
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_Y_Carriage.gif)
 ### Additionnal informations
 
 ***
 ## SubAss_Y_Wheel_Bracket
 ### Exploded-view
 ### Animation 
-![](https://github.com/BenjaminMoff/MixUS/blob/main/SubAss_Y_Wheel_Bracket.gif)
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_Y_Wheel_Bracket.gif)
 ### Additionnal informations
 
 ***
 ## SubAss_Z_Motor_Bracket
 ### Exploded-view
 ### Animation 
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_Z_Motor_Bracket.gif)
 ### Additionnal informations
 * Two assembly are requires : 
 
@@ -73,5 +80,6 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 ## SubAss_Z_Pusher
 ### Exploded-view
 ### Animation 
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_Z_Pusher.gif)
 ### Additionnal informations
 
