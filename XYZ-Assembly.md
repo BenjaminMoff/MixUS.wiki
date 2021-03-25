@@ -1,5 +1,4 @@
-For each sub-assembly, follow the corresponding animation and exploded-view. If you want to pause the animation, you can use the youtube link or mp4 link to download the animation. This page will specifie some detail about the assembly process for some sub-assembly.
-
+For each sub-assembly, follow the corresponding animation and exploded-view. If you want to pause the animation, you can use the youtube link or mp4 link to download the animation. This page will specifie some detail about the assembly process for some sub-assembly. For all sub-assembly, start with installing all the insert. 
 
 For each stepper motor, you will need to remove 2 opposites screws. This allow to use M3 x 12mm everywhere in the assembly. 
 
