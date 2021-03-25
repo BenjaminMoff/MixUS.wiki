@@ -134,6 +134,7 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 ### Animation 
 [MP4](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20MP4/SubAss_Z_Pusher.mp4)
 [YouTube]()
+
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_Z_Pusher.gif)
 ### Additionnal informations
 
