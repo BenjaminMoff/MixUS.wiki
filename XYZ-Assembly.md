@@ -1,24 +1,37 @@
-For each sub-assembly, follow the corresponding animation and exploded-view. This page will specifie some detail about the assembly process for some sub-assembly.
+For each sub-assembly, follow the corresponding animation and exploded-view. If you want to pause the animation, you can use the youtube link or mp4 link to download the animation. This page will specifie some detail about the assembly process for some sub-assembly.
+
+
 For each stepper motor, you will need to remove 2 opposites screws. This allow to use M3 x 12mm everywhere in the assembly. 
 
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Nema17.png)
 
 ***
-## [SubAss_2040_Extrusion](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20MP4/SubAss_2040_Extrusion.mp4)
+## SubAss_2040_Extrusion
 ### Exploded-view
 ### Animation 
+[MP4](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20MP4/SubAss_2040_Extrusion.mp4)
+[YouTube]()
+
+
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_2040_Extrusion.gif)
 ### Additionnal informations  
+
+
 * 2 types of inserts/screw are used : 
+
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/2040_insert_Screw_Type.png)
 * 3 configurations of « 2040_Connector_Extrusion » are used :
+
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Connector_type.png)
 
 
 ***
-## [SubAss_X_Carriage](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20MP4/SubAss_X_Carriage.mp4)
+## SubAss_X_Carriage
 ### Exploded-view
 ### Animation 
+[MP4](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20MP4/SubAss_X_Carriage.mp4)
+[YouTube]()
+
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_X_Carriage.gif)
 ### Additionnal information
 * If you feel that « Y_Pinion » is loose on the nema17 shaft, you can install a M2.5 Insert and use a M2.5 screw to secure it. : 
@@ -37,45 +50,63 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Wiring4.jpg)
 
 ***
-## [SubAss_X_Connector_Plate](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20MP4/SubAss_X_Connector_Plate.mp4)
+## SubAss_X_Connector_Plate
 ### Exploded-view
 ### Animation 
+[MP4](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20MP4/SubAss_X_Connector_Plate.mp4)
+[YouTube]()
+
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_X_Connector_Plate.gif)
 ### Additionnal informations
 
 
 ***
-## [SubAss_X_Idler_Plate](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20MP4/SubAss_X_Idler_Plate.mp4)
+## SubAss_X_Idler_Plate
 ### Exploded-view
 ### Animation 
+[MP4](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20MP4/SubAss_X_Idler_Plate.mp4)
+[YouTube]()
+
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_X_Idler_Plate.gif)
 ### Additionnal informations
 
 ***
-## [SubAss_X_Motor_Plate](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20MP4/SubAss_X_Motor_Plate.mp4)
+## SubAss_X_Motor_Plate
 ### Exploded-view
 ### Animation 
+[MP4](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20MP4/SubAss_X_Motor_Plate.mp4)
+[YouTube]()
+
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_X_Motor_Plate.gif)
 ### Additionnal informations
 
 ***
-## [SubAss_Y_Carriage](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20MP4/SubAss_Y_Carriage.mp4)
+## SubAss_Y_Carriage
 ### Exploded-view
 ### Animation 
+[MP4](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20MP4/SubAss_Y_Carriage.mp4)
+[YouTube]()
+
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_Y_Carriage.gif)
 ### Additionnal informations
 
 ***
-## [SubAss_Y_Wheel_Bracket](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20MP4/SubAss_Y_Wheel_Bracket.mp4)
+## SubAss_Y_Wheel_Bracket 
 ### Exploded-view
 ### Animation 
+[MP4](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20MP4/SubAss_Y_Wheel_Bracket.mp4)
+[YouTube]()
+
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_Y_Wheel_Bracket.gif)
 ### Additionnal informations
 
 ***
-## [SubAss_Z_Motor_Bracket](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20MP4/SubAss_Z_Motor_Bracket.mp4)
+## SubAss_Z_Motor_Bracket 
 ### Exploded-view
 ### Animation 
+[MP4](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20MP4/SubAss_Z_Motor_Bracket.mp4)
+[YouTube]()
+
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_Z_Motor_Bracket.gif)
 ### Additionnal informations
 * Two assembly are requires : 
@@ -85,9 +116,11 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
    2. Y_Wheel_bracket (Symmetry configuration)
 
 ***
-## [SubAss_Z_Pusher](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20MP4/SubAss_Z_Pusher.mp4)
+## SubAss_Z_Pusher 
 ### Exploded-view
 ### Animation 
+[MP4](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20MP4/SubAss_Z_Pusher.mp4)
+[YouTube]()
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_Z_Pusher.gif)
 ### Additionnal informations
 
