@@ -85,7 +85,9 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Animation%20GIF/SubAss_X_Idler_Plate.gif)
 ### Additionnal informations
-* « X_Idler_Plate » has a slot to adjust the tension of the belt. 
+* « X_Idler_Plate » has a slot to adjust the tension of the belt :
+
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Slot_Idler_Plate.png)
 
 
 ***
@@ -165,5 +167,7 @@ For each stepper motor, you will need to remove 2 opposites screws. This allow t
 ![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Orientation_SubAss_X_Connector_Plate.png)
 
 * Pass the GT2 belt inside the extrusion and secure it with tie-wrap :
+
+![](https://github.com/BenjaminMoff/MixUS/blob/main/Doc%20-%20Assembly%20guide/Picture%20Assembly/Tie_Wrap_X_belt.png)
 
 * Use these screws to adjust the homing position of the Z axis :
