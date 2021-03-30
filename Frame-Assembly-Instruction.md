@@ -1,0 +1,2 @@
+- Montrer comment mettre les écrous des panneaux/acrylique avec une vis
+- Expliquer qu'on le fait à la découpe laser mais ça se fait aussi à la scie sauteuse
