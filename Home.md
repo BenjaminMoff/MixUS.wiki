@@ -8,4 +8,4 @@ The robot has 3 axis of movements. The Y axis allows the user to put the cup in 
 
 To save cost, the X axis roll on a 3D printed 2040 extrusions. All 3D printed parts are held togheter with plastic inserts. To control everything, we use a 3D printer control board (rambo board 1.4) with the Marlin firmware. We choose this option because it's fit all our needs and we didn't have to redo code.
 
-You can download the CAD files [here](mettre un lien). The BOM is [here](https://github.com/BenjaminMoff/MixUS/blob/main/Mechanical%20Assembly/BOM.xlsx).
+You can download the CAD files [here](https://github.com/BenjaminMoff/MixUS/tree/main/Mechanical%20Assembly/CAD). The BOM is [here](https://github.com/BenjaminMoff/MixUS/blob/main/Mechanical%20Assembly/BOM.xlsx).
