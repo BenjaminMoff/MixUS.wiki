@@ -1,4 +1,4 @@
-[1. Home](https://github.com/BenjaminMoff/MixUS/wiki/1.-Home)
+[1. Home](https://github.com/BenjaminMoff/MixUS/wiki)
 
 [2. Tools & Skills needed](https://github.com/BenjaminMoff/MixUS/wiki/2.-Tools-&-skills-needed)
 
