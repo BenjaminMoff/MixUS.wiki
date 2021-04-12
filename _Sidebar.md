@@ -1,1 +1,1 @@
-allo
+[1. Home](https://github.com/BenjaminMoff/MixUS/wiki/1.-Home)
