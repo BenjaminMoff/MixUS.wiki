@@ -4,7 +4,7 @@
 
 [3. XYZ Assembly](https://github.com/BenjaminMoff/MixUS/wiki/3.-XYZ-Assembly)
 
-[4. Frame Assembly](https://github.com/BenjaminMoff/MixUS/wiki/4.-Frame-Assembly)
+[4. Frame Assembly](https://github.com/BenjaminMoff/MixUS/wiki/4.%C2%A0Frame-Assembly)
 
 [5. Flashing the Marlin Firmware](https://github.com/BenjaminMoff/MixUS/wiki/5.-Flashing-the-Marlin-Firmware)
 
